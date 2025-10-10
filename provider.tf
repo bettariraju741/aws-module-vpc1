@@ -7,7 +7,7 @@ terraform {
   }
   backend "s3" {
     bucket = "aws-terraform-vpc"
-    key = "terraform-vpc-demo"
+    key = "terraform-vpc"
     dynamodb_table = "terrform-locking"
     region = "us-east-1"
   }
